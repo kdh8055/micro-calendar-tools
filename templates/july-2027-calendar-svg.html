@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="google-site-verification" content="hgCeyUtpAJscBs4iMAGOwGsks7_qC5PuYllgiBPliyA" />
+  <title>Free July 2027 Calendar Template SVG</title>
+  <meta name="description" content="Editable July 2027 monthly calendar SVG template." />
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: #0f1115; color: #eef1f5; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 32px 20px 60px; }
+    h1 { font-size: 28px; margin: 0 0 8px; }
+    .sub { color: #9aa3b2; font-size: 14px; margin: 0 0 24px; }
+    .grid { display: grid; grid-template-columns: 330px 1fr; gap: 20px; }
+    @media (max-width: 820px) { .grid { grid-template-columns: 1fr; } }
+    .card { background: #181b22; border: 1px solid #2a2f3a; border-radius: 12px; padding: 20px; }
+    .section-head { display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px; }
+    .section-title { font-size: 12px; font-weight: 700; color: #cbd5e1; text-transform: uppercase; letter-spacing: 0.4px; }
+    .reset-btn { padding: 4px 10px; font-size: 11px; font-weight: 600; border-radius: 6px; border: 1px solid #334155; background: #0f1115; color: #9aa3b2; cursor: pointer; }
+    .reset-btn:hover { color: #eef1f5; border-color: #38bdf8; }
+    label { display: flex; justify-content: space-between; font-size: 12px; color: #9aa3b2; margin: 12px 0 4px; }
+    input[type="text"], input[type="number"], select { width: 100%; padding: 10px 12px; border-radius: 8px; border: 1px solid #2a2f3a; background: #0f1115; color: #eef1f5; font-size: 14px; }
+    .check-row { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 13px; color: #cbd5e1; cursor: pointer; }
+    .dl-btn { width: 100%; margin-top: 16px; padding: 12px; border: 0; border-radius: 8px; background: #38bdf8; color: #05131c; font-weight: 700; font-size: 14px; cursor: pointer; }
+    .dl-btn:hover { opacity: 0.9; }
+    .note { font-size: 12px; color: #7e8797; margin-top: 12px; line-height: 1.5; }
+    .preview { background: #e5e7eb; border-radius: 10px; padding: 18px; min-height: 460px; display: flex; align-items: center; justify-content: center; overflow: auto; }
+    .preview svg { background: #fff; box-shadow: 0 8px 24px rgba(0,0,0,0.18); max-width: 100%; max-height: 520px; height: auto; }
+    .monetize-box { margin-top: 26px; border: 1px solid #2a2f3a; border-radius: 12px; background: #12161f; padding: 18px; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>July 2027 Calendar Template SVG</h1>
+    <p class="sub">Create crisp monthly calendars and habit tracker grids sized for US Letter, A4, or A5. Editable vector SVG — 100% browser-based.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div class="section-head">
+          <span class="section-title">Layout Settings</span>
+          <button type="button" class="reset-btn" id="resetAll">Reset</button>
+        </div>
+
+        <label for="mode">Template Type</label>
+        <select id="mode">
+          <option value="monthly" selected>Monthly Calendar Grid</option>
+          <option value="habit">Monthly Habit Tracker (Rows)</option>
+        </select>
+
+        <label for="paper">Paper Size</label>
+        <select id="paper">
+          <option value="letter-l" selected>US Letter Landscape (11 × 8.5 in)</option>
+          <option value="letter-p">US Letter Portrait (8.5 × 11 in)</option>
+          <option value="a4-l">A4 Landscape (297 × 210 mm)</option>
+          <option value="a4-p">A4 Portrait (210 × 297 mm)</option>
+          <option value="a5-p">A5 Portrait (148 × 210 mm)</option>
+        </select>
+
+        <label for="year">Year</label>
+        <input id="year" type="number" min="2025" max="2035" value="2027" />
+
+        <label for="month">Month</label>
+        <select id="month">
+          <option value="1">January</option>
+          <option value="2">February</option>
+          <option value="3">March</option>
+          <option value="4">April</option>
+          <option value="5">May</option>
+          <option value="6">June</option>
+          <option value="7" selected>July</option>
+          <option value="8">August</option>
+          <option value="9">September</option>
+          <option value="10">October</option>
+          <option value="11">November</option>
+          <option value="12">December</option>
+        </select>
+
+        <label for="weekStart">Week Starts On (Calendar Mode)</label>
+        <select id="weekStart">
+          <option value="0" selected>Sunday (US Standard)</option>
+          <option value="1">Monday (EU / Planner Standard)</option>
+        </select>
+
+        <label for="habitRows">Habit Rows (Tracker Mode)</label>
+        <input id="habitRows" type="number" min="4" max="20" value="10" />
+
+        <label for="titleOverride">Custom Subtitle (Optional)</label>
+        <input id="titleOverride" type="text" placeholder="e.g., MONTHLY PLANNER" />
+
+        <label class="check-row"><input id="showNotes" type="checkbox" checked /> Include Notes Section (Calendar)</label>
+
+        <button class="dl-btn" id="dl">Download Editable SVG</button>
+        <div class="note">Sized in exact points (pt) for Adobe Illustrator, Canva, Affinity, and high-res PDF printing.</div>
+      </div>
+
+      <div class="card">
+        <div class="preview" id="preview"></div>
+      </div>
+    </div>
+
+    <div style="margin-top:24px;font-size:12px;line-height:1.8;color:#9aa3b2;"><strong>More Calendar &amp; Tracker SVGs:</strong> <a href="/templates/2027-monthly-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">2027 Monthly Calendar Printable SVG</a> · <a href="/templates/2028-monthly-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">2028 Monthly Calendar Printable SVG</a> · <a href="/templates/2027-a4-calendar-monday-start.html" style="color:#38bdf8;text-decoration:none;">2027 A4 Calendar (Monday Start) SVG Maker</a> · <a href="/templates/habit-tracker-printable-svg.html" style="color:#38bdf8;text-decoration:none;">Monthly Habit Tracker Printable SVG</a> · <a href="/templates/a5-habit-tracker-planner-svg.html" style="color:#38bdf8;text-decoration:none;">A5 Habit Tracker Insert SVG</a> · <a href="/templates/january-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">January 2027 Calendar Template SVG</a> · <a href="/templates/february-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">February 2027 Calendar Template SVG</a> · <a href="/templates/march-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">March 2027 Calendar Template SVG</a> · <a href="/templates/april-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">April 2027 Calendar Template SVG</a> · <a href="/templates/may-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">May 2027 Calendar Template SVG</a> · <a href="/templates/june-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">June 2027 Calendar Template SVG</a> · <a href="/templates/july-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">July 2027 Calendar Template SVG</a> · <a href="/templates/august-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">August 2027 Calendar Template SVG</a> · <a href="/templates/september-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">September 2027 Calendar Template SVG</a> · <a href="/templates/october-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">October 2027 Calendar Template SVG</a> · <a href="/templates/november-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">November 2027 Calendar Template SVG</a> · <a href="/templates/december-2027-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">December 2027 Calendar Template SVG</a> · <a href="/templates/a4-portrait-calendar-svg.html" style="color:#38bdf8;text-decoration:none;">A4 Portrait Monthly Calendar SVG</a> · <a href="/templates/a4-habit-tracker-15-rows.html" style="color:#38bdf8;text-decoration:none;">15-Row Habit Tracker A4 SVG Template</a> · <a href="/templates/us-letter-portrait-calendar.html" style="color:#38bdf8;text-decoration:none;">US Letter Portrait Calendar SVG Maker</a></div>
+    <!-- Future AdSense / Gumroad slot -->
+    <div class="monetize-box">
+      <div style="font-size:15px; font-weight:700; color:#eef1f5; margin-bottom:6px;">
+        Need a Complete 2027–2028 Printable Planner &amp; Tracker Pack?
+      </div>
+      <div style="font-size:13px; color:#9aa3b2; margin-bottom:14px;">
+        Get 30+ commercial-ready monthly calendars, weekly spreads, habit trackers &amp; log sheets in Adobe Illustrator (.AI) &amp; SVG formats.
+      </div>
+      <div style="display:flex; gap:10px; justify-content:center; flex-wrap:wrap;">
+        <a href="https://kdhorizon20.gumroad.com/l/calendar-pack" target="_blank" rel="noopener"
+           style="display:inline-block; padding:10px 18px; border-radius:8px; background:#ff90e8; color:#111; font-weight:700; font-size:14px; text-decoration:none;">
+          Get 30+ AI &amp; SVG Templates ($4.99) &rarr;
+        </a>
+        <a href="https://paypal.me/kdh8055" target="_blank" rel="noopener"
+           style="display:inline-block; padding:10px 18px; border-radius:8px; background:#0070ba; color:#fff; font-weight:700; font-size:14px; text-decoration:none;">
+          Tip via PayPal &rarr;
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    const MM_TO_PT = 2.83464567;
+    const PAPERS = {
+      "letter-l": { w: 11 * 72, h: 8.5 * 72, label: "US-Letter-L" },
+      "letter-p": { w: 8.5 * 72, h: 11 * 72, label: "US-Letter-P" },
+      "a4-l": { w: 297 * MM_TO_PT, h: 210 * MM_TO_PT, label: "A4-L" },
+      "a4-p": { w: 210 * MM_TO_PT, h: 297 * MM_TO_PT, label: "A4-P" },
+      "a5-p": { w: 148 * MM_TO_PT, h: 210 * MM_TO_PT, label: "A5-P" }
+    };
+    const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+    const DAYS_SUN = ["SUN","MON","TUE","WED","THU","FRI","SAT"];
+    const DAYS_MON = ["MON","TUE","WED","THU","FRI","SAT","SUN"];
+
+    const modeEl = document.getElementById("mode");
+    const paperEl = document.getElementById("paper");
+    const yearEl = document.getElementById("year");
+    const monthEl = document.getElementById("month");
+    const weekStartEl = document.getElementById("weekStart");
+    const habitRowsEl = document.getElementById("habitRows");
+    const titleOverrideEl = document.getElementById("titleOverride");
+    const showNotesEl = document.getElementById("showNotes");
+    const previewEl = document.getElementById("preview");
+
+    document.getElementById("resetAll").addEventListener("click", () => {
+      modeEl.value = "monthly";
+      paperEl.value = "letter-l";
+      yearEl.value = 2027;
+      monthEl.value = "1";
+      weekStartEl.value = "0";
+      habitRowsEl.value = 10;
+      titleOverrideEl.value = "";
+      showNotesEl.checked = true;
+      render();
+    });
+
+    function esc(s) {
+      return String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;");
+    }
+
+    function textC(x, y, fs, weight, fill, txt, anchor = "middle") {
+      return `<text x="${x.toFixed(2)}" y="${(y + fs * 0.35).toFixed(2)}" font-family="Arial, Helvetica, sans-serif" font-size="${fs.toFixed(2)}" font-weight="${weight}" fill="${fill}" text-anchor="${anchor}" style="text-anchor:${anchor};">${esc(txt)}</text>`;
+    }
+
+    function buildSVG() {
+      const mode = modeEl.value;
+      const p = PAPERS[paperEl.value] || PAPERS["letter-l"];
+      const W = p.w;
+      const H = p.h;
+      const year = Math.min(2035, Math.max(2025, parseInt(yearEl.value, 10) || 2027));
+      const month = Math.min(12, Math.max(1, parseInt(monthEl.value, 10) || 1));
+      const weekStart = parseInt(weekStartEl.value, 10) || 0;
+      const habitRows = Math.min(20, Math.max(4, parseInt(habitRowsEl.value, 10) || 10));
+      const subTitle = titleOverrideEl.value.trim() || (mode === "monthly" ? "MONTHLY CALENDAR" : "HABIT TRACKER");
+
+      const margin = 36;
+      const innerW = W - margin * 2;
+      const headerH = 54;
+      const topY = margin + headerH;
+      const daysInMonth = new Date(year, month, 0).getDate();
+
+      let body = "";
+      // Header
+      body += textC(margin, margin + 16, 22, "bold", "#111111", `${MONTHS[month - 1].toUpperCase()} ${year}`, "start");
+      body += textC(W - margin, margin + 16, 10, "bold", "#666666", subTitle, "end");
+      body += `<line x1="${margin}" y1="${(topY - 12).toFixed(2)}" x2="${(W - margin).toFixed(2)}" y2="${(topY - 12).toFixed(2)}" stroke="#111111" stroke-width="1.2" />`;
+
+      if (mode === "monthly") {
+        const notesH = showNotesEl.checked ? 54 : 0;
+        const availH = H - topY - margin - notesH - (notesH > 0 ? 14 : 0);
+        const dowH = 22;
+        const gridY = topY + dowH;
+        const gridH = availH - dowH;
+
+        const firstDayRaw = new Date(year, month - 1, 1).getDay();
+        const offset = (firstDayRaw - weekStart + 7) % 7;
+        const totalCells = offset + daysInMonth;
+        const rows = Math.ceil(totalCells / 7);
+        const colW = innerW / 7;
+        const rowH = gridH / rows;
+        const dows = weekStart === 0 ? DAYS_SUN : DAYS_MON;
+
+        // Day headers
+        for (let c = 0; c < 7; c++) {
+          const cx = margin + c * colW + colW / 2;
+          body += `<rect x="${(margin + c * colW).toFixed(2)}" y="${topY.toFixed(2)}" width="${colW.toFixed(2)}" height="${dowH}" fill="#f3f4f6" stroke="#111111" stroke-width="0.6" />`;
+          body += textC(cx, topY + dowH / 2, 9.5, "bold", "#111111", dows[c]);
+        }
+
+        // Day cells
+        for (let r = 0; r < rows; r++) {
+          for (let c = 0; c < 7; c++) {
+            const x = margin + c * colW;
+            const y = gridY + r * rowH;
+            const dayNum = r * 7 + c - offset + 1;
+            body += `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${colW.toFixed(2)}" height="${rowH.toFixed(2)}" fill="#ffffff" stroke="#cbd5e1" stroke-width="0.6" />`;
+            if (dayNum >= 1 && dayNum <= daysInMonth) {
+              body += textC(x + 7, y + 11, 10, "bold", "#111111", String(dayNum), "start");
+            }
+          }
+        }
+        // Outer border
+        body += `<rect x="${margin}" y="${topY.toFixed(2)}" width="${innerW.toFixed(2)}" height="${availH.toFixed(2)}" fill="none" stroke="#111111" stroke-width="1" />`;
+
+        if (showNotesEl.checked) {
+          const ny = topY + availH + 14;
+          body += `<rect x="${margin}" y="${ny.toFixed(2)}" width="${innerW.toFixed(2)}" height="${notesH}" fill="#fafafa" stroke="#94a3b8" stroke-width="0.7" />`;
+          body += textC(margin + 8, ny + 12, 8.5, "bold", "#64748b", "NOTES / PRIORITIES", "start");
+        }
+      } else {
+        // Habit Tracker Grid
+        const labelColW = Math.max(115, innerW * 0.24);
+        const gridW = innerW - labelColW;
+        const cellW = gridW / daysInMonth;
+        const headH = 26;
+        const gridY = topY + headH;
+        const availH = H - gridY - margin;
+        const rowH = availH / habitRows;
+
+        // Top left HABIT header
+        body += `<rect x="${margin}" y="${topY.toFixed(2)}" width="${labelColW.toFixed(2)}" height="${headH}" fill="#f3f4f6" stroke="#111111" stroke-width="0.6" />`;
+        body += textC(margin + 8, topY + headH / 2, 9.5, "bold", "#111111", "HABIT / GOAL", "start");
+
+        // Day number headers
+        for (let d = 1; d <= daysInMonth; d++) {
+          const x = margin + labelColW + (d - 1) * cellW;
+          body += `<rect x="${x.toFixed(2)}" y="${topY.toFixed(2)}" width="${cellW.toFixed(2)}" height="${headH}" fill="#f3f4f6" stroke="#111111" stroke-width="0.6" />`;
+          body += textC(x + cellW / 2, topY + headH / 2, Math.min(8.5, cellW * 0.48), "bold", "#111111", String(d));
+        }
+
+        // Habit rows
+        for (let r = 0; r < habitRows; r++) {
+          const y = gridY + r * rowH;
+          const bg = r % 2 === 1 ? "#f8fafc" : "#ffffff";
+          body += `<rect x="${margin}" y="${y.toFixed(2)}" width="${labelColW.toFixed(2)}" height="${rowH.toFixed(2)}" fill="${bg}" stroke="#cbd5e1" stroke-width="0.6" />`;
+          body += textC(margin + 8, y + rowH / 2, 8.5, "normal", "#94a3b8", `${r + 1}.`, "start");
+          for (let d = 1; d <= daysInMonth; d++) {
+            const x = margin + labelColW + (d - 1) * cellW;
+            body += `<rect x="${x.toFixed(2)}" y="${y.toFixed(2)}" width="${cellW.toFixed(2)}" height="${rowH.toFixed(2)}" fill="${bg}" stroke="#cbd5e1" stroke-width="0.5" />`;
+          }
+        }
+        body += `<rect x="${margin}" y="${topY.toFixed(2)}" width="${innerW.toFixed(2)}" height="${(headH + availH).toFixed(2)}" fill="none" stroke="#111111" stroke-width="1" />`;
+      }
+
+      return `<svg xmlns="http://www.w3.org/2000/svg" width="${W.toFixed(2)}" height="${H.toFixed(2)}" viewBox="0 0 ${W.toFixed(2)} ${H.toFixed(2)}">
+  <rect x="0" y="0" width="${W.toFixed(2)}" height="${H.toFixed(2)}" fill="#ffffff" />
+  <g id="EDITABLE_CALENDAR">
+    ${body}
+  </g>
+</svg>`;
+    }
+
+    function render() { previewEl.innerHTML = buildSVG(); }
+    [modeEl, paperEl, yearEl, monthEl, weekStartEl, habitRowsEl, titleOverrideEl, showNotesEl].forEach(el => el.addEventListener("input", render));
+    render();
+
+    document.getElementById("dl").addEventListener("click", () => {
+      const svg = buildSVG();
+      const blob = new Blob([svg], { type: "image/svg+xml" });
+      const a = document.createElement("a");
+      a.href = URL.createObjectURL(blob);
+      const p = PAPERS[paperEl.value] || PAPERS["letter-l"];
+      a.download = `${modeEl.value}-${yearEl.value}-${String(monthEl.value).padStart(2, "0")}-${p.label}.svg`;
+      a.click();
+    });
+  </script>
+</body>
+</html>
